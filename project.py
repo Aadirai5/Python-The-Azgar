@@ -1,29 +1,24 @@
-from abc import ABC, abstractmethod
+class BankAccount:
 
-# Abstract Class
-class Vehicle(ABC):
+    def __init__(self, balance):
+        self.__balance = balance
 
-    @abstractmethod
-    def start(self):
-        pass
+    def deposit(self, amount):
+        self.__balance += amount
 
+    def withdraw(self, amount):
+        if amount <= self.__balance:
+            self.__balance -= amount
+        else:
+            print("Insufficient Balance")
 
-# Child Class
-class Car(Vehicle):
-
-    def start(self):
-        print("Car engine started")
-
-
-# Child Class
-class Bike(Vehicle):
-
-    def start(self):
-        print("Bike engine started")
+    def show_balance(self):
+        print("Balance:", self.__balance)
 
 
-c = Car()
-c.start()
+aadi = BankAccount(10000)
 
-b = Bike()
-b.start()
+aadi.deposit(5000)
+aadi.withdraw(2000)
+
+aadi.show_balance()
