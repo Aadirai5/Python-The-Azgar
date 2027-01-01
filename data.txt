@@ -1,2 +1,11 @@
-Aadi rai
-Anu 
+Hello Aadi
+Welcome to Python
+File Handling ExampleAppend Operation
+Append Operation
+Append Operation
+Append Operation
+Append Operation
+Append Operation
+Append Operation
+Append Operation
+Append Operation
